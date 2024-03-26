@@ -11,7 +11,7 @@ A library for converting quantities between different units.
 [Units](#units)
 
 ## unit.Convert()
-```c#
+```c
 [SHARED]
 number = unit.Convert(UnitData data, number value, string fromUnit, string toUnit)
 ```
@@ -25,7 +25,7 @@ Converts the supplied value from one unit to another based on the supplied [Unit
 4. **[string] toUnit**<br>The unit to convert the value to.
 
 ## unit.Length()
-```c#
+```c
 [SHARED]
 number = unit.Length(number value, string fromUnit, string toUnit)
 ```
@@ -49,7 +49,7 @@ end
 ```
 
 ## unit.Mass()
-```c#
+```c
 [SHARED]
 number = unit.Mass(number value, string fromUnit, string toUnit)
 ```
@@ -62,7 +62,7 @@ Converts the supplied value from one [mass] unit to another.
 4. **[string] toUnit**<br>The unit to convert the value to.
 
 ## unit.Temperature()
-```c#
+```c
 [SHARED]
 number = unit.Temperature(number value, string fromUnit, string toUnit)
 ```
@@ -75,7 +75,7 @@ Converts the supplied value from one [temperature] unit to another.
 4. **[string] toUnit**<br>The unit to convert the value to.
 
 ## unit.Time()
-```c#
+```c
 [SHARED]
 number = unit.Length(number value, string fromUnit, string toUnit)
 ```
