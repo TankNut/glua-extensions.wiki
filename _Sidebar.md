@@ -6,5 +6,5 @@
 - [**Entity**](https://github.com/TankNut/glua-extensions/wiki/Entity)
 - [**table**](https://github.com/TankNut/glua-extensions/wiki/Table)
 ### Libraries:
-- [**unit**](https://github.com/TankNut/glua-extensions/wiki/Unit)
+- [**unit**](https://github.com/TankNut/glua-extensions/wiki/unit)
 - **primitive**
