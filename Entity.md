@@ -1,5 +1,9 @@
 Extensions for the [Entity] metatable.
 
+| Table of Contents |
+| --- |
+[Entity:SetForceTransmit()](#entitysetforcetransmit)
+
 ## Entity:SetForceTransmit()
 ```c#
 [SERVER]
