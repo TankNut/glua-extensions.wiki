@@ -1,9 +1,27 @@
 Extensions for the [Entity] metatable.
 
-## Functions
-| Realm | Returns | Function | Description |
-| --- | --- | --- | --- |
-| [server] | | Entity:SetForceTransmit([bool]&nbsp;force) | Forces the entity to be considered in PVS for networking purposes.<br>This works by setting [`EFL_IN_SKYBOX`](https://wiki.facepunch.com/gmod/Enums/EFL#EFL_IN_SKYBOX).
+## Entity:SetForceTransmit()
+```lua
+Entity:SetForceTransmit(bool force)
+```
+### Description
+Forces the entity to be considered in [PVS](https://developer.valvesoftware.com/wiki/PVS) for networking purposes.
+
+### Arguments
+1. **[bool] force**<br>True to force the entity to transmit, false to make it obey normal PVS rules.
+
+#### Example
+This will make NPC's and players always transmit, allowing their positions to be known in real-time even when in another room.
+```lua
+if SERVER then
+	hook.Add("OnEntityCreated", "ForceTransmitMobs", function(ent)
+		if IsValid(ent) and (ent:IsNPC() or ent:IsPlayer()) then
+			ent:SetForceTransmit(true)
+		end
+	end)
+end
+
+```
 
 <!-- Realms -->
 [Client]: https://wiki.facepunch.com/gmod/States#client
