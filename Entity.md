@@ -9,7 +9,7 @@ Entity:SetForceTransmit(bool force)
 Forces the entity to be considered in [PVS](https://developer.valvesoftware.com/wiki/PVS) for networking purposes.
 
 ### Arguments
-1. **[bool] force**<br>True to force the entity to transmit, false to make it obey normal PVS rules.
+1. **[bool] force**<br>true to force the entity to transmit, false to make it obey normal PVS rules.
 
 #### Example
 This will make NPC's and players always transmit, allowing their positions to be known in real-time even when in another room.
