@@ -7,7 +7,6 @@ Extension functions for the [table] library.
 [table.FilterSequential()](#tablefiltersequential)
 [table.Lookup()](#tablelookup)
 
-
 ## table.Map()
 ```c#
 [SHARED]
