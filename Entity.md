@@ -1,7 +1,7 @@
 Extensions for the [Entity] metatable.
 
 ## Entity:SetForceTransmit()
-```lua
+```c#
 [SERVER]
 Entity:SetForceTransmit(bool force)
 ```
