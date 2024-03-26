@@ -68,7 +68,7 @@ Conversions for source related units are sourced from [Valve Developer Community
 | `h` | Hours |
 | `d` | Days |
 | `w` | Weeks |
-| `mon` | Months | `1 mon = (365 days / 12)` |
+| `mon` | Months | `1 mon = (365 days / 12)`
 | `y` | Years |
 
 <!-- Realms -->
