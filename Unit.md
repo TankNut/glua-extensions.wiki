@@ -92,7 +92,7 @@ Note: Keys should be **lowercase** only as units are passed through [string.lowe
 
 For direct conversion, numbers are first multiplied by the unit's value to standardize them and then divided by the other unit's value to translate them to the new unit.
 
-For callbacks, the To or From function is called.
+For callbacks, the To or From function is called based on which direction the value is moving.
 
 ## Units
 Conversions for source related units are sourced from [Valve Developer Community](https://developer.valvesoftware.com/wiki/Dimensions_(Half-Life_2_and_Counter-Strike:_Source)).
