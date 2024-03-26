@@ -5,7 +5,7 @@ Extensions for the [Entity] metatable.
 [Entity:SetForceTransmit()](#entitysetforcetransmit)
 
 ## Entity:SetForceTransmit()
-```c#
+```c
 [SERVER]
 Entity:SetForceTransmit(bool force)
 ```
