@@ -30,13 +30,11 @@ For direct conversion, numbers are first multiplied by the unit's value to stand
 Conversions for source related units are sourced from [Valve Developer Community](https://developer.valvesoftware.com/wiki/Dimensions_(Half-Life_2_and_Counter-Strike:_Source)).
 
 ### Length
-<details><summary>Click to expand</summary>
-
-| Specifier | Unit |
-| --- | --- |
-| `u` | World scale unit |
-| `su` | Skybox scale unit |
-| `cu` | Character scale unit |
+| Specifier | Unit | Notes |
+| --- | --- | --- |
+| `u` | World scale unit | `1 ft = 16 u`
+| `su` | Skybox scale unit | `1 ft = 1 su`
+| `cu` | Character scale unit | `1 ft = 12 cu`
 | `mm` | Milimeters |
 | `cm` | Centimeters |
 | `m` | Meters |
@@ -47,11 +45,7 @@ Conversions for source related units are sourced from [Valve Developer Community
 | `mi` | Miles |
 | `nmi` | Nautical Miles |
 
-</details>
-
 ### Mass
-<details><summary>Click to expand</summary>
-
 | Specifier | Unit |
 | --- | --- |
 | `mg` | Miligrams |
@@ -60,22 +54,14 @@ Conversions for source related units are sourced from [Valve Developer Community
 | `t` | Metric Tons |
 | `lb` | Pounds |
 
-</details>
-
 ### Temperature
-<details><summary>Click to expand</summary>
-
 | Specifier | Unit |
 | --- | --- |
 | `c` | Celsius |
 | `k` | Kelvin |
 | `f` | Fahrenheit |
 
-</details>
-
 ### Time
-<details><summary>Click to expand</summary>
-
 | Specifier | Unit | Notes |
 | --- | --- | --- |
 | `ms` | Milliseconds |
@@ -84,10 +70,8 @@ Conversions for source related units are sourced from [Valve Developer Community
 | `h` | Hours |
 | `d` | Days |
 | `w` | Weeks |
-| `mon` | Months | Defined as 365 days divided by 12 months |
+| `mon` | Months | `1 mon = (365 days / 12)` |
 | `y` | Years |
-
-</details>
 
 <!-- Realms -->
 [Client]: https://wiki.facepunch.com/gmod/States#client
