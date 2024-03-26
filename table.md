@@ -8,7 +8,7 @@ Extension functions for the [table] library.
 [table.Lookup()](#tablelookup)
 
 ## table.Map()
-```c#
+```c
 [SHARED]
 table = table.Map(table tab, function callback)
 ```
@@ -20,7 +20,7 @@ Returns a new table populated with the result of calling `callback` for each key
 2. **[function] callback:** `any = callback(any value, any key)`<br>The callback to call for each key-value pair.
 
 ## table.Filter()
-```c#
+```c
 [SHARED]
 table = table.Filter(table tab, function callback)
 ```
@@ -34,7 +34,7 @@ Preserves table keys.
 2. **[function] callback:** `bool = callback(any value, any key)`<br>The callback to call for each key-value pair.
 
 ## table.FilterSequential()
-```c#
+```c
 [SHARED]
 table = table.FilterSequential(table tab, function callback)
 ```
@@ -48,7 +48,7 @@ Does not preserve table keys, but instead returns a sequential table.
 2. **[function] callback:** `bool = callback(any value, any key)`<br>The callback to call for each key-value pair.
 
 ## table.Lookup()
-```c#
+```c
 [SHARED]
 table = table.FilterSequential(table tab, function callback)
 ```
