@@ -37,6 +37,17 @@ Converts the supplied value from one [length] unit to another.
 3. **[string] fromUnit**<br>The unit to convert the value from.
 4. **[string] toUnit**<br>The unit to convert the value to.
 
+#### Example
+Prints out the distance between the player's eyes and whatever they're looking at, both in source units and meters.
+```lua
+if CLIENT then
+	local distance = LocalPlayer():GetEyeTrace().Fraction * 32768
+
+	print(distance) -- 3337.000...
+	print(unit.Length(distance, "u", "m")) -- 63.569...
+end
+```
+
 ## unit.Mass()
 ```c#
 [SHARED]
