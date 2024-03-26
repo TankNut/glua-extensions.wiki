@@ -9,11 +9,10 @@ A library that leverages [mesh](https://wiki.facepunch.com/gmod/mesh) functions 
 primitive.Cylinder(IMesh mesh = nil, number height, number radius1, number radius2, number steps, color = color_white)
 ```
 ### Description
-Returns a new table populated with the result of calling `callback` for each key-value pair.
+Generates a capped cylinder or cone depending on the arguments passed.
 
 ### Arguments
-1. **[table] tab**<br>The table to map.
-2. **[function] callback:** `any = callback(any value, any key)`<br>The callback to call for each key-value pair.
+1. **[IMesh] mesh**<br>The mesh to write to. Can be omitted if you're drawing a dynamic mesh.
 
 <!-- Realms -->
 [Client]: https://wiki.facepunch.com/gmod/States#client
