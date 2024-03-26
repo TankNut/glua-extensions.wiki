@@ -2,6 +2,7 @@ Extensions for the [Entity] metatable.
 
 ## Entity:SetForceTransmit()
 ```lua
+[SERVER]
 Entity:SetForceTransmit(bool force)
 ```
 ### Description
