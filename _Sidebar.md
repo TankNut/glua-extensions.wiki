@@ -2,8 +2,8 @@
 
 - [Home](https://github.com/TankNut/glua-extensions/wiki)
 
-## Extensions:
+### Extensions:
 - **entity**
-## Libraries:
+### Libraries:
 - [**unit**](https://github.com/TankNut/glua-extensions/wiki/Unit)
 - **primitive**
