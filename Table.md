@@ -2,10 +2,10 @@ Extension functions for the [table] library.
 
 | Table of Contents |
 | --- |
-[table.Map()](#table.Map())
-[table.Filter()](#table.Filter())
-[table.FilterSequential()](#table.FilterSequential())
-[table.Lookup()](#table.Lookup())
+[table.Map()](#tablemap)
+[table.Filter()](#tablefilter)
+[table.FilterSequential()](#tablefiltersequential)
+[table.Lookup()](#tablelookup))
 
 
 ## table.Map()
