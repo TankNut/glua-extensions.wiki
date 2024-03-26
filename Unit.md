@@ -1,5 +1,19 @@
 A library for converting quantities between different units.
 
+## unit.Convert()
+```c#
+[SHARED]
+number = unit.Convert(UnitData data, number value, string fromUnit, string toUnit)
+```
+### Description
+Converts the passed value from one unit to another based on the supplied [UnitData].
+
+### Arguments
+1. **[UnitData] data**<br>The data source to use for the conversion.
+2. **[number] value**<br>The value to convert.
+3. **[string] fromUnit**<br>The unit to convert the value from.
+4. **[string] toUnit**<br>The unit to convert the value to.
+
 ## Functions
 Unit formats are **not** case-sensitive.
 | Realm | Returns | Function | Description |
