@@ -1,5 +1,3 @@
-# Unit library
-
 A library for converting quantities between different units.
 
 ## Functions
