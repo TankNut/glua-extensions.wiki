@@ -1,0 +1,14 @@
+# Welcome to the glua-extensions wiki!
+
+The bulk of the code is split into two distinct sections, these being **Extensions** and **Libraries**.
+
+**Extensions** add functionality to existing code, this includes both libraries like [table](https://wiki.facepunch.com/gmod/table) and metatables like [Entity](https://wiki.facepunch.com/gmod/Entity).
+
+**Libraries** either add new libraries, add new functions to [util](https://wiki.facepunch.com/gmod/util) or add new globals.
+
+## Navigation:
+- **Extensions**
+   - **entity**
+- **Libraries**
+   - **unit**
+   - **primitive**
