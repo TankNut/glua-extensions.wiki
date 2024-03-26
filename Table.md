@@ -5,7 +5,7 @@ Extension functions for the [table] library.
 [table.Map()](#tablemap)
 [table.Filter()](#tablefilter)
 [table.FilterSequential()](#tablefiltersequential)
-[table.Lookup()](#tablelookup))
+[table.Lookup()](#tablelookup)
 
 
 ## table.Map()
