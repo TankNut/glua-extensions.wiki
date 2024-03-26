@@ -9,7 +9,7 @@ The bulk of the code is split into two distinct sections, these being **Extensio
 ## Navigation:
 - **Extensions**
    - [**Entity**](https://github.com/TankNut/glua-extensions/wiki/Entity)
-   - [**table**](https://github.com/TankNut/glua-extensions/wiki/Table)
+   - [**table**](https://github.com/TankNut/glua-extensions/wiki/table)
 - **Libraries**
-   - [**unit**](https://github.com/TankNut/glua-extensions/wiki/Unit)
+   - [**unit**](https://github.com/TankNut/glua-extensions/wiki/unit)
    - **primitive**
