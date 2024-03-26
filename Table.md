@@ -66,6 +66,8 @@ local lookup = table.Lookup({TYPE_BOOL, TYPE_STRING})
 function IsBoolOrString(value)
 	return tobool(lookup[value])
 end
+
+print(IsBoolOrString(true)) -- true
 ```
 
 <!-- Realms -->
