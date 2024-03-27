@@ -27,11 +27,6 @@ if SERVER then
 end
 ```
 
-<!-- Realms -->
-[Client]: https://wiki.facepunch.com/gmod/States#client
-[Server]: https://wiki.facepunch.com/gmod/States#client
-[Shared]: https://wiki.facepunch.com/gmod/States#other
-
 <!-- Types -->
 [bool]: https://wiki.facepunch.com/gmod/boolean
 [number]: https://wiki.facepunch.com/gmod/number
