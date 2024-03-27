@@ -63,11 +63,6 @@ Finishes a multi-segment ring started with [render.StartRings()](#renderstartrin
 - [examples/rings_soft.lua](https://github.com/TankNut/glua-extensions/blob/master/examples/rings_soft.lua)
 - [examples/rings_wallhack.lua](https://github.com/TankNut/glua-extensions/blob/master/examples/rings_wallhack.lua)
 
-<!-- Realms -->
-[Client]: https://wiki.facepunch.com/gmod/States#client
-[Server]: https://wiki.facepunch.com/gmod/States#client
-[Shared]: https://wiki.facepunch.com/gmod/States#other
-
 <!-- Types -->
 [bool]: https://wiki.facepunch.com/gmod/boolean
 [number]: https://wiki.facepunch.com/gmod/number
