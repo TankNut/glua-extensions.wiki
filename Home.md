@@ -12,4 +12,4 @@ The bulk of the code is split into two distinct sections, these being **Extensio
    - [**table**](https://github.com/TankNut/glua-extensions/wiki/table)
 - **Libraries**
    - [**unit**](https://github.com/TankNut/glua-extensions/wiki/unit)
-   - **primitive**
+   - [**primitive**](https://github.com/TankNut/glua-extensions/wiki/primitive)
