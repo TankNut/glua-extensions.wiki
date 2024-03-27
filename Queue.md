@@ -1,4 +1,4 @@
-A [first-in-first-out](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) data structure.
+A util function that provides a [first-in-first-out](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) data structure.
 
 | Table of Contents |
 | --- |
