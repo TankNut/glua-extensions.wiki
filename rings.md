@@ -8,7 +8,7 @@ The reason things are formatted this way is to mimic the [beam](https://wiki.fac
 [render.StartRings()](#renderstartrings)
 [render.AddRing()](#renderaddring)
 [render.EndRings()](#renderendrings)
-[See Also](#seealso)
+[See Also](#see-also)
 
 ## render.DrawRing()
 ```c
