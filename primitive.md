@@ -1,4 +1,4 @@
-A library that leverages [mesh](https://wiki.facepunch.com/gmod/mesh) functions to create primitive 3D shapes. Functions here usually have counterparts in the render library and IMesh metatable.
+A library that leverages [mesh](https://wiki.facepunch.com/gmod/mesh) functions to create primitive 3D shapes. Functions here usually have counterparts in the render library and [IMesh] metatable.
 
 | Table of Contents |
 | --- |
@@ -32,5 +32,5 @@ Generates a capped [right circular cylinder](https://en.wikipedia.org/wiki/Right
 [table]: https://wiki.facepunch.com/gmod/table
 [function]:https://wiki.facepunch.com/gmod/function
 [Entity]: https://wiki.facepunch.com/gmod/entity
-[IMesh]: https://wiki.facepunch.com/gmod/IMesh
+[IMesh]: https://github.com/TankNut/glua-extensions/wiki/IMesh
 [Color]: https://wiki.facepunch.com/gmod/Color
