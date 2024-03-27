@@ -10,4 +10,5 @@
 ### Libraries:
 - [**primitive**](https://github.com/TankNut/glua-extensions/wiki/primitive)
 - [**rings**](https://github.com/TankNut/glua-extensions/wiki/rings)
+- [**Queue**](https://github.com/TankNut/glua-extensions/wiki/Queue)
 - [**unit**](https://github.com/TankNut/glua-extensions/wiki/unit)
