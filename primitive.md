@@ -1,4 +1,4 @@
-A library that leverages [mesh](https://wiki.facepunch.com/gmod/mesh) functions to create primitive 3D shapes. Functions here usually have counterparts in the render library and [IMesh] metatable.
+A library that leverages [mesh](https://wiki.facepunch.com/gmod/mesh) functions to create primitive 3D shapes. Functions here usually have counterparts in the [render](https://github.com/TankNut/glua-extensions/wiki/render) library and [IMesh] metatable.
 
 | Table of Contents |
 | --- |
