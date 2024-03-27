@@ -7,7 +7,7 @@ A library that leverages [mesh](https://wiki.facepunch.com/gmod/mesh) functions 
 ## primitive.Cylinder()
 ```c
 [CLIENT]
-primitive.Cylinder(IMesh mesh = nil, number height, number radius1, number radius2, number steps, color = color_white)
+primitive.Cylinder(IMesh mesh = nil, number height, number radius1, number radius2, number steps, Color color = color_white)
 ```
 ### Description
 Generates a capped [right circular cylinder](https://en.wikipedia.org/wiki/Right_circular_cylinder) or cone depending on the arguments passed.
