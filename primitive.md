@@ -2,6 +2,7 @@ A library that leverages [mesh](https://wiki.facepunch.com/gmod/mesh) functions 
 
 | Table of Contents |
 | --- |
+[primitive.Cylinder()](#primitivecylinder)
 
 ## primitive.Cylinder()
 ```c
@@ -13,6 +14,11 @@ Generates a capped [right circular cylinder](https://en.wikipedia.org/wiki/Right
 
 ### Arguments
 1. **[IMesh] mesh**<br>The mesh to write to. Can be omitted if you're drawing a dynamic mesh.
+2. **[number] height**<br>The height of the cylinder. A negative value will make the cylinder render inside out.
+3. **[number] radius1**<br>The radius of the bottom face of the cylinder. A value of 0 removes the face entirely.
+4. **[number] radius2**<br>The radius of the top face of the cylinder. A value of 0 removes the face entirely.
+5. **[number] steps**<br>The amount of steps. This controls the quality of the cylinder. Higher values will lower performance significantly.
+6. **[Color] color**<br>The color used to draw the cylinder.
 
 <!-- Realms -->
 [Client]: https://wiki.facepunch.com/gmod/States#client
@@ -27,3 +33,4 @@ Generates a capped [right circular cylinder](https://en.wikipedia.org/wiki/Right
 [function]:https://wiki.facepunch.com/gmod/function
 [Entity]: https://wiki.facepunch.com/gmod/entity
 [IMesh]: https://wiki.facepunch.com/gmod/IMesh
+[Color]: https://wiki.facepunch.com/gmod/Color
