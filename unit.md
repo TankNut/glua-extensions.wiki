@@ -152,11 +152,6 @@ Conversions for source related units are sourced from [Valve Developer Community
 | `mon` | Months | `1 mon = (365 days / 12)`
 | `y` | Years |
 
-<!-- Realms -->
-[Client]: https://wiki.facepunch.com/gmod/States#client
-[Server]: https://wiki.facepunch.com/gmod/States#client
-[Shared]: https://wiki.facepunch.com/gmod/States#other
-
 <!-- Types -->
 [number]: https://wiki.facepunch.com/gmod/number
 [string]: https://wiki.facepunch.com/gmod/string
