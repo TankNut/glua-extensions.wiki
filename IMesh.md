@@ -13,7 +13,7 @@ IMesh:BuildCylinder(number height, number radius1, number radius2, number steps,
 Builds this IMesh with data from [primitive.Cylinder](https://github.com/TankNut/glua-extensions/wiki/primitive#primitivecylinder).
 
 ### Arguments
-2. **[number] height**<br>The height of the cylinder. A negative value will make the cylinder render inside out.
+2. **[number] height**<br>The height of the cylinder. A negative value will make it render inside out.
 3. **[number] radius1**<br>The radius of the bottom face of the cylinder. A value of 0 removes the face entirely.
 4. **[number] radius2**<br>The radius of the top face of the cylinder. A value of 0 removes the face entirely.
 5. **[number] steps**<br>The amount of steps. This controls the quality of the cylinder. Higher values will lower performance significantly.
