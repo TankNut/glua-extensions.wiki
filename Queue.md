@@ -1,4 +1,4 @@
-A util function that provides a [first-in-first-out](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) data structure.
+A [util] function that provides a [first-in-first-out](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) data structure.
 
 | Table of Contents |
 | --- |
@@ -52,6 +52,7 @@ Queue:Empty()
 Removes all of the items from the queue.
 
 <!-- Types -->
+[util]: https://wiki.facepunch.com/gmod/util
 [bool]: https://wiki.facepunch.com/gmod/boolean
 [number]: https://wiki.facepunch.com/gmod/number
 [string]: https://wiki.facepunch.com/gmod/string
