@@ -7,4 +7,4 @@
 - [**table**](https://github.com/TankNut/glua-extensions/wiki/Table)
 ### Libraries:
 - [**unit**](https://github.com/TankNut/glua-extensions/wiki/unit)
-- **primitive**
+- [**primitive**](https://github.com/TankNut/glua-extensions/wiki/primitive)
