@@ -10,7 +10,7 @@ Extension functions for the [IMesh](https://wiki.facepunch.com/gmod/IMesh) metat
 IMesh:BuildCylinder(number height, number radius1, number radius2, number steps, Color color = color_white)
 ```
 ### Description
-Builds this IMesh with data from [primitive.Cylinder()](https://github.com/TankNut/glua-extensions/wiki/primitive#primitivecylinder).
+Builds this IMesh with data from [primitive.Cylinder](https://github.com/TankNut/glua-extensions/wiki/primitive#primitivecylinder).
 
 ### Arguments
 2. **[number] height**<br>The height of the cylinder. A negative value will make the cylinder render inside out.
