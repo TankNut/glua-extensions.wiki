@@ -20,11 +20,6 @@ Generates a capped [right circular cylinder](https://en.wikipedia.org/wiki/Right
 5. **[number] steps**<br>The amount of steps. This controls the quality of the cylinder. Higher values will lower performance significantly.
 6. **[Color] color**<br>The color used to draw the cylinder.
 
-<!-- Realms -->
-[Client]: https://wiki.facepunch.com/gmod/States#client
-[Server]: https://wiki.facepunch.com/gmod/States#client
-[Shared]: https://wiki.facepunch.com/gmod/States#other
-
 <!-- Types -->
 [bool]: https://wiki.facepunch.com/gmod/boolean
 [number]: https://wiki.facepunch.com/gmod/number
