@@ -2,6 +2,7 @@ Extension functions for the [render](https://wiki.facepunch.com/gmod/render) lib
 
 | Table of Contents |
 | --- |
+[render.DrawCylinder()](#renderdrawcylinder)
 
 ## render.DrawCylinder()
 ```c
