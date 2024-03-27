@@ -11,5 +11,6 @@ The bulk of the code is split into two distinct sections, these being **Extensio
    - [**Entity**](https://github.com/TankNut/glua-extensions/wiki/Entity)
    - [**table**](https://github.com/TankNut/glua-extensions/wiki/table)
 - **Libraries**
-   - [**unit**](https://github.com/TankNut/glua-extensions/wiki/unit)
    - [**primitive**](https://github.com/TankNut/glua-extensions/wiki/primitive)
+   - [**rings**](https://github.com/TankNut/glua-extensions/wiki/rings)
+   - [**unit**](https://github.com/TankNut/glua-extensions/wiki/unit)
